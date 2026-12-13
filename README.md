@@ -1,8 +1,4 @@
-## 👋Hi, I'm Dev THakkar
 
-
-
-- 
 # **Hi, I'm Dev Thakkar 👋**
 
 I'm a B.Sc. IT student interested in cybersecurity, ethical hacking, Python development, and technology. I enjoy learning new skills, experimenting with tools, and building projects that solve real-world problems.
